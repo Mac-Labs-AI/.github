@@ -22,7 +22,7 @@ Mac Labs AI is the research lab of [Mackenzie O'Brien](https://github.com/mso-do
 
 **HealixPath**, built for the Hugging Face MCP 1st Birthday with [DevRubenArevalo](https://github.com/DevRubenArevalo), is an MCP health assistant that runs on free open models ([project page](https://mso-docs.github.io/HealixPath/), [Space](https://huggingface.co/spaces/mackenzietechdocs/HealixPath), [code](https://github.com/mso-docs/HealixPath)).
 
-Seventeen public [hackathon projects](https://mso-docs.github.io/mac-portfolio/hackathons/) have shipped since August 2025.
+Nineteen public [hackathon projects](https://mso-docs.github.io/mac-portfolio/hackathons/) have shipped since August 2025.
 
 We also keep internal dev tooling for local research workflows and GPU fleet monitoring. Those repositories stay private.
 
