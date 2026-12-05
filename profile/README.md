@@ -2,7 +2,7 @@
   <img src="banner.png" alt="Mac Labs AI" width="1280">
 </p>
 
-Mac Labs AI is the research lab of [Mackenzie Arevalo](https://github.com/mso-docs). We study how language models represent, suppress, and act on knowledge, and we build tools that make documentation answerable, with a longer project list on the [portfolio](https://mso-docs.github.io/mac-portfolio/).
+Mac Labs AI is the research lab of [Mackenzie Arevalo](https://github.com/mso-docs). We work in AI engineering and AI safety research: how language models represent, suppress, and act on knowledge, along with agent, MCP, and evaluation tooling. A longer project list is on the [portfolio](https://mso-docs.github.io/mac-portfolio/).
 
 ## Research
 
