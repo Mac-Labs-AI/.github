@@ -26,9 +26,11 @@ Nineteen public [hackathon projects](https://mso-docs.github.io/mac-portfolio/ha
 
 We also keep internal dev tooling for local research workflows and GPU fleet monitoring. Those repositories stay private.
 
-## People
+## About
 
-Mackenzie Arevalo leads the lab. [Ruben Arevalo](https://github.com/DevRubenArevalo) collaborates on tools work, including HealixPath.
+**Mackenzie Arevalo**, Founder, works in AI engineering and research, and is now focusing that work on AI safety: how language models represent, suppress, and act on knowledge, and on tools that make documentation answerable. She leads the lab's public research and the collaborations that grow out of it.
+
+**[Ruben Arevalo](https://github.com/DevRubenArevalo)**, Cofounder, is a software engineering veteran of more than twenty-five years who works as a hybrid of a forward-deployed engineer and an agentic engineer: close to the problem, and close to the agents that help solve it. He has built retrieval-augmented generation (RAG), Model Context Protocol (MCP), and other tooling projects, including public collaborations with Mackenzie such as HealixPath, Paper Scout, and Swarm Fidelity. He has also built a proprietary agent harness and an expert system. ([LinkedIn](https://www.linkedin.com/in/ruben-arevalo/))
 
 ## Links
 
