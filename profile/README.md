@@ -28,7 +28,7 @@ We also keep internal dev tooling for local research workflows and GPU fleet mon
 
 ## About
 
-**Mackenzie Arevalo**, Founder, works in AI engineering and research, and is now focusing that work on AI safety: how language models represent, suppress, and act on knowledge, and on tools that make documentation answerable. She leads the lab's public research and the collaborations that grow out of it.
+**Mackenzie Arevalo**, Founder, works in AI engineering and AI safety research, with a focus on how language models represent, suppress, and act on knowledge. Her public research includes Unlearning vs. Hiding, which placed in the top 25% of the Lexsi AI Safety and Alignment Hackathon; an Apart Research sprint on a linear answerability signal; and NeurIPS paper reproductions published on Hugging Face. She builds agent and MCP tools such as hidden-char-scan for openSUSE Hack Week 26 and Proofline for the Kane CLI Online Hackathon, and has collaborated with Ruben Arevalo on HealixPath, Paper Scout, and Swarm Fidelity. She has also built writing and documentation tools, including DocsNavigator MCP.
 
 **[Ruben Arevalo](https://github.com/DevRubenArevalo)**, Cofounder, is a software engineering veteran of more than twenty-five years who works as a hybrid of a forward-deployed engineer and an agentic engineer: close to the problem, and close to the agents that help solve it. He has built retrieval-augmented generation (RAG), Model Context Protocol (MCP), and other tooling projects, including public collaborations with Mackenzie such as HealixPath, Paper Scout, and Swarm Fidelity. He has also built a proprietary agent harness and an expert system. ([LinkedIn](https://www.linkedin.com/in/ruben-arevalo/))
 
