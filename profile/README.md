@@ -2,7 +2,7 @@
   <img src="banner.png" alt="Mac Labs AI" width="1280">
 </p>
 
-Mac Labs AI is the research lab of [Mackenzie O'Brien](https://github.com/mso-docs). We study how language models represent, suppress, and act on knowledge, and we build tools that make documentation answerable, with a longer project list on the [portfolio](https://mso-docs.github.io/mac-portfolio/).
+Mac Labs AI is the research lab of [Mackenzie Arevalo](https://github.com/mso-docs). We study how language models represent, suppress, and act on knowledge, and we build tools that make documentation answerable, with a longer project list on the [portfolio](https://mso-docs.github.io/mac-portfolio/).
 
 ## Research
 
@@ -28,7 +28,7 @@ We also keep internal dev tooling for local research workflows and GPU fleet mon
 
 ## People
 
-Mackenzie O'Brien leads the lab. [Ruben Arevalo](https://github.com/DevRubenArevalo) collaborates on tools work, including HealixPath.
+Mackenzie Arevalo leads the lab. [Ruben Arevalo](https://github.com/DevRubenArevalo) collaborates on tools work, including HealixPath.
 
 ## Links
 
