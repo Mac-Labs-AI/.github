@@ -22,7 +22,7 @@ Mac Labs AI is the research lab of [Mackenzie Arevalo](https://github.com/mso-do
 
 **HealixPath**, built for the Hugging Face MCP 1st Birthday with [DevRubenArevalo](https://github.com/DevRubenArevalo), is an MCP health assistant that runs on free open models ([project page](https://mso-docs.github.io/HealixPath/), [Space](https://huggingface.co/spaces/mackenzietechdocs/HealixPath), [code](https://github.com/mso-docs/HealixPath)).
 
-Nineteen public [hackathon projects](https://mso-docs.github.io/mac-portfolio/hackathons/) have shipped since August 2025.
+Twenty-five public [hackathon projects](https://mso-docs.github.io/mac-portfolio/hackathons/) have shipped since August 2025, including five submitted reproductions for Hugging Face's [Reproduce with ML Intern: NeurIPS 2026 papers](https://huggingface.co/Neurips-2026-MLIntern-Repro) hackathon: [JensUn](https://huggingface.co/spaces/mackenzietechdocs/repro-2509.02820-jensun), [LTD (Forgetting Has Neighbors)](https://huggingface.co/spaces/mackenzietechdocs/repro-2605.31317-forgetting-has-neighbors), [CLReg](https://huggingface.co/spaces/mackenzietechdocs/repro-2601.22028-clreg), [MindGuard](https://huggingface.co/spaces/mackenzietechdocs/repro-2602.00950-mindguard), and [MUNKEY](https://huggingface.co/spaces/mackenzietechdocs/repro-2603.15033-munkey), each with an interactive explainer.
 
 We also keep internal dev tooling for local research workflows and GPU fleet monitoring. Those repositories stay private.
 
